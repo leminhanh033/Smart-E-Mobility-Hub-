@@ -13,7 +13,7 @@ Mở Terminal (hoặc Command Prompt / PowerShell trên Windows) và chạy các
 - Kiểm tra npm (thường đi kèm với Node.js):
   npm -v
 - Kiểm tra yarn:
-  yarn 
+  yarn --version
 ### Bước 1: Cài đặt
 Nếu đã có yarn, sử dụng lệnh yarn install
 Nếu chỉ có npm thì sử dụng lệnh npm install
